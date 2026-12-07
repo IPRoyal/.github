@@ -6,7 +6,7 @@ We run a proxy network for web scraping, testing and data collection, and this i
 
 The examples use IPRoyal endpoints, but you can point them at your own proxies instead. In the newer repos, credentials come from environment variables, and offline tests run on GitHub Actions.
 
-## Proxies
+## Products
 
 | Product | What it's for |
 |---|---|
@@ -14,7 +14,7 @@ The examples use IPRoyal endpoints, but you can point them at your own proxies i
 | [ISP](https://iproyal.com/isp-proxies/?utm_source=Github&utm_medium=Repo&utm_campaign=repos&utm_content=org-profile&utm_term=readme-product) | 500K+ static IPs for long sessions |
 | [Datacenter](https://iproyal.com/datacenter-proxies/?utm_source=Github&utm_medium=Repo&utm_campaign=repos&utm_content=org-profile&utm_term=readme-product) | Per-IP pricing in 60+ locations, for speed-sensitive work |
 | [Mobile](https://iproyal.com/mobile-proxies/?utm_source=Github&utm_medium=Repo&utm_campaign=repos&utm_content=org-profile&utm_term=readme-product) | 4.5M+ mobile IPs, for app QA and mobile ad checks |
-| [Web Unblocker](https://iproyal.com/web-unblocker/?utm_source=Github&utm_medium=Repo&utm_campaign=repos&utm_content=org-profile&utm_term=readme-product) | One proxy endpoint that picks headers, cookies and the IP for each request and retries failures, billed per 1,000 requests |
+| [Web Scraping API](https://iproyal.com/web-scraping-api/?utm_source=Github&utm_medium=Repo&utm_campaign=repos&utm_content=org-profile&utm_term=readme-product) | One API request turns a URL or search keyword into HTML, JSON or Markdown, with proxies, rendering and retries on our side, billed per 1,000 successful requests |
 
 Setup guides and API reference: [docs.iproyal.com](https://docs.iproyal.com/).
 
