@@ -26,11 +26,14 @@ Setup guides and API reference: [docs.iproyal.com](https://docs.iproyal.com/).
 - [how-to-use-iproyal-proxies-with-python-requests](https://github.com/IPRoyal/how-to-use-iproyal-proxies-with-python-requests): residential proxies with Requests, from the first request to rotation
 - [iproyal-datacenter-proxy-scraping](https://github.com/IPRoyal/iproyal-datacenter-proxy-scraping): async scraping with httpx through rotating datacenter IPs, saved to CSV
 - [mobile-ad-verification-with-iproyal-mobile-proxies](https://github.com/IPRoyal/mobile-ad-verification-with-iproyal-mobile-proxies): checking how mobile ads show up, with mobile proxies and Playwright
+- [isp-proxies-persistent-sessions](https://github.com/IPRoyal/isp-proxies-persistent-sessions): one static ISP IP per account or browser profile, with cookies saved between runs and a check that the IP is still the same
 
 ### Errors, blocks and retries
 
 - [cloudflare-errors-1015-1020-403](https://github.com/IPRoyal/cloudflare-errors-1015-1020-403): tells 1015, 1020 and 403 apart from a response, then applies the fix for each
 - [cloudflare-403](https://github.com/IPRoyal/cloudflare-403): Cloudflare 403 Forbidden errors in JavaScript
+- [datadome-blocks-python](https://github.com/IPRoyal/datadome-blocks-python): spots a DataDome block in a response, then backs off, retries on a new IP, and stops after a few blocks
+- [perimeterx-blocks-python](https://github.com/IPRoyal/perimeterx-blocks-python): tells PerimeterX (HUMAN) block pages and rate limits apart, with backoff, cookies kept per IP, and a report at the end
 - [python-requests-403](https://github.com/IPRoyal/python-requests-403): what causes a 403 in Python Requests and what to change
 - [python-requests-retry](https://github.com/IPRoyal/python-requests-retry): retrying failed requests in Python
 - [axios-retry](https://github.com/IPRoyal/axios-retry): the axios-retry plugin, with examples of failed requests
@@ -44,11 +47,18 @@ Setup guides and API reference: [docs.iproyal.com](https://docs.iproyal.com/).
 - [how-to-scrape-a-website-that-requires-a-login](https://github.com/IPRoyal/how-to-scrape-a-website-that-requires-a-login): logging in and keeping the session while you scrape
 - [python-download-images](https://github.com/IPRoyal/python-download-images): downloading images from URLs with urllib3, wget or Requests
 - [zillow-scraper-python](https://github.com/IPRoyal/zillow-scraper-python): Zillow search results and listings, with US state targeting and CSV or JSON output
+- [yelp-scraper-python](https://github.com/IPRoyal/yelp-scraper-python): Yelp search results and business pages, with city targeting and CSV or JSON output
+- [indeed-scraper-python](https://github.com/IPRoyal/indeed-scraper-python): Indeed job searches and job pages, using an exit IP from the same country as the site
+- [ebay-price-tracker-python](https://github.com/IPRoyal/ebay-price-tracker-python): eBay item and search prices on a schedule, with SQLite history and a price change report
+- [youtube-scraper-python](https://github.com/IPRoyal/youtube-scraper-python): YouTube video metadata, channel and playlist lists, comments, and transcripts with yt-dlp, no video downloads
 - [scrape-data-from-expedia](https://github.com/IPRoyal/scrape-data-from-expedia): collecting data from Expedia
 
 ### Browser automation
 
 - [puppeteer-stealth](https://github.com/IPRoyal/puppeteer-stealth): Puppeteer with puppeteer-extra-plugin-stealth behind residential proxies, one context per sticky session
+- [playwright-wait-for-page-load](https://github.com/IPRoyal/playwright-wait-for-page-load): the ways to wait for a page in Playwright, in Node.js and Python, tried out on a local demo site
+- [selenium-headless-proxy-auth](https://github.com/IPRoyal/selenium-headless-proxy-auth): headless Chrome and Firefox in Selenium 4 with username and password proxies
+- [camoufox-python](https://github.com/IPRoyal/camoufox-python): Camoufox (now Camoucat) through residential proxies, one sticky session per browser
 - [python-headless-browser-selenium](https://github.com/IPRoyal/python-headless-browser-selenium): running Selenium headless in Python
 - [undetected-chromedriver-python](https://github.com/IPRoyal/undetected-chromedriver-python): the Undetected ChromeDriver library with Python Selenium
 - [puppeteer-sharp-xpath](https://github.com/IPRoyal/puppeteer-sharp-xpath): Puppeteer Sharp and XPath selectors in C#
